@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODOアプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>TODO</h1>
+
+    <section class="card">
+      <form id="new-todo-form" class="new-todo">
+        <input id="new-todo-input" type="text" placeholder="やることを入力して Enter" maxlength="200" autocomplete="off" aria-label="新しいTODO" autofocus>
+        <button type="submit">追加</button>
+      </form>
+
+      <ul id="todo-list" class="todo-list"></ul>
+      <p id="empty-message" class="empty-message"></p>
+
+      <footer id="footer" class="footer" hidden>
+        <span id="todo-count"></span>
+        <div class="filters" role="group" aria-label="表示の絞り込み">
+          <button type="button" data-filter="all">すべて</button>
+          <button type="button" data-filter="active">未完了</button>
+          <button type="button" data-filter="completed">完了済み</button>
+        </div>
+        <button type="button" id="clear-completed" class="clear-completed">完了済みを削除</button>
+      </footer>
+    </section>
+
+    <p class="hint">タスクをダブルクリックすると編集できます（Enter で確定 / Esc で取り消し）</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
