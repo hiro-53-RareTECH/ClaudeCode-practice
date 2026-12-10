@@ -23,7 +23,9 @@ claude
 
 `todo-app/` に TODO アプリを作成。HTML / CSS / JavaScript だけで動くので、ビルドやインストールは不要。
 
-- 開き方（WSL から Windows のブラウザで開く）: `explorer.exe "$(wslpath -w todo-app/index.html)"`
+- 公開URL: https://hiro-53-raretech.github.io/ClaudeCode-practice/
+  - GitHub Pages で公開。`todo-app/` を変更して main に push すると自動で再デプロイされる（`.github/workflows/pages.yml`）
+- ローカルでの開き方（WSL から Windows のブラウザで開く）: `explorer.exe "$(wslpath -w todo-app/index.html)"`
 - 機能: 追加、完了の切り替え、ダブルクリックで編集、削除、絞り込み（すべて・未完了・完了済み）、完了済みの一括削除
 - データはブラウザの localStorage に保存されるので、ページを閉じても消えない（ブラウザごとに別々に保存される）
 - 日本語入力で変換を確定する Enter が「編集の確定」と誤って扱われないよう、IME 入力中かどうかを判定している
