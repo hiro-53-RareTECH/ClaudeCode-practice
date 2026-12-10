@@ -23,8 +23,11 @@ claude
 
 `todo-app/` に TODO アプリを作成。HTML / CSS / JavaScript だけで動くので、ビルドやインストールは不要。
 
-- 公開URL: https://hiro-53-raretech.github.io/ClaudeCode-practice/
-  - GitHub Pages で公開。`todo-app/` を変更して main に push すると自動で再デプロイされる（`.github/workflows/pages.yml`）
+- 公開URL（GitHub Pages）: https://hiro-53-raretech.github.io/ClaudeCode-practice/
+  - `todo-app/` を変更して main に push すると自動で再デプロイされる（`.github/workflows/pages.yml`）
+- 公開URL（Vercel）: https://todo-app-six-smoky-22.vercel.app
+  - GitHub と連携済み。main に push するたびに自動で再デプロイされる（Root Directory は `todo-app`）
+  - main 以外のブランチを push すると、プレビュー用の URL が作られる
 - ローカルでの開き方（WSL から Windows のブラウザで開く）: `explorer.exe "$(wslpath -w todo-app/index.html)"`
 - 機能: 追加、完了の切り替え、ダブルクリックで編集、削除、絞り込み（すべて・未完了・完了済み）、完了済みの一括削除
 - データはブラウザの localStorage に保存されるので、ページを閉じても消えない（ブラウザごとに別々に保存される）
